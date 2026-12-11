@@ -2,26 +2,38 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fun with Friends 2027</title>
 <style>
-body { font-family: Arial, sans-serif; background: #111; color: #fff; margin: 0; padding: 20px; }
-h1 { text-align: center; color: #e74c3c; }
-.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; max-width: 1200px; margin: 40px auto; }
-.card { background: #222; border-radius: 12px; overflow: hidden; text-align: center; padding: 15px; }
-.card a { color: #fff; text-decoration: none; font-size: 1.3em; font-weight: bold; }
-.card p { color: #aaa; }
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600&display=swap');
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Inter', sans-serif; background: #0d0d0d; color: #f5f5f5; }
+header { text-align: center; padding: 60px 20px 40px; background: linear-gradient(180deg, #1a1a1a 0%, #0d0d0d 100%); }
+h1 { font-family: 'Playfair Display', serif; font-size: 3.2rem; margin: 0; color: #fff; letter-spacing: -1px; }
+.subtitle { color: #c9a227; font-weight: 600; letter-spacing: 4px; text-transform: uppercase; font-size: 0.9rem; margin-top: 10px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+.card { background: #1a1a1a; border-radius: 16px; overflow: hidden; transition: transform 0.3s ease; border: 1px solid #333; }
+.card:hover { transform: translateY(-6px); }
+.card-content { padding: 20px; text-align: center; }
+.card h2 { margin: 0 0 6px; font-family: 'Playfair Display', serif; font-size: 1.6rem; }
+.card p { margin: 0; color: #aaa; font-size: 0.95rem; }
+.card a { text-decoration: none; color: inherit; display: block; }
+footer { text-align: center; padding: 40px 20px; color: #666; font-size: 0.85rem; }
 </style>
 </head>
 <body>
-<h1>Fun with Friends Swimsuit 2027</h1>
-<p style="text-align:center;">Sports Illustrated style profiles of the guys</p>
+<header>
+  <h1>Fun with Friends</h1>
+  <div class="subtitle">Swimsuit 2027</div>
+</header>
 <div class="grid">
-  <div class="card"><a href="jeff.html">Jeff Donabedian</a><p>January & May</p></div>
-  <div class="card"><a href="anthony.html">Anthony Pugliese</a><p>February & October</p></div>
-  <div class="card"><a href="jay.html">Jay Valsamis</a><p>March & December</p></div>
-  <div class="card"><a href="mike.html">Mike Lucente</a><p>April & June</p></div>
-  <div class="card"><a href="taylor.html">Taylor Tedder</a><p>July & September • Man of the Year</p></div>
-  <div class="card"><a href="jerrad.html">Jerrad Hare</a><p>August & November</p></div>
+  <div class="card"><a href="jeff.html"><div class="card-content"><h2>Jeff Donabedian</h2><p>January & May</p></div></a></div>
+  <div class="card"><a href="anthony.html"><div class="card-content"><h2>Anthony Pugliese</h2><p>February & October</p></div></a></div>
+  <div class="card"><a href="jay.html"><div class="card-content"><h2>Jay Valsamis</h2><p>March & December</p></div></a></div>
+  <div class="card"><a href="mike.html"><div class="card-content"><h2>Mike Lucente</h2><p>April & June</p></div></a></div>
+  <div class="card"><a href="taylor.html"><div class="card-content"><h2>Taylor Tedder</h2><p>July & September • Man of the Year</p></div></a></div>
+  <div class="card"><a href="jerrad.html"><div class="card-content"><h2>Jerrad Hare</h2><p>August & November</p></div></a></div>
 </div>
+<footer>Fun with Friends 2027</footer>
 </body>
 </html>
